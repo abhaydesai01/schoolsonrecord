@@ -30,3 +30,4 @@ Sources: https://schoolsonrecord.com/data/mumbai-ib-results/
 - [How do the IB Diploma, A Levels and ISC differ?](https://schoolsonrecord.com/guides/ib-diploma-vs-a-levels-vs-isc/)
 - [Can a child join the IB Diploma after IGCSE, MYP or ICSE?](https://schoolsonrecord.com/guides/igcse-myp-or-icse-before-the-ib-diploma/)
 - [What should you ask an IB school on a visit?](https://schoolsonrecord.com/guides/questions-to-ask-an-ib-school/)
+- [When do IB results come out, and are they in time for university?](https://schoolsonrecord.com/guides/ib-results-dates-and-university-deadlines/)
